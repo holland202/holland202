@@ -3,8 +3,8 @@
     "repo": "principia-artificialis",
     "label": "Principia Artificialis",
     "role": "Research program",
-    "sha": "61e7a504aeeb3e3909268934c4d262820641be20",
-    "date": "2026-12-07"
+    "sha": "09217c240402becb84f45d9ab6ea50e6a3b4e3e7",
+    "date": "2026-12-13"
   },
   {
     "repo": "sovereign-veritas",
@@ -17,8 +17,8 @@
     "repo": "sovereign-memory-layer",
     "label": "Sovereign Memory",
     "role": "Offline memory",
-    "sha": "5054809d67c1725b23aebdf11cbf882bc681d9bb",
-    "date": "2026-11-13"
+    "sha": "d88a66fe8dcfcbccea94d1bb84a449678df747fe",
+    "date": "2026-12-13"
   },
   {
     "repo": "veritas-holo",
@@ -31,7 +31,7 @@
     "repo": "veritas-science",
     "label": "Veritas Science",
     "role": "Scientific validation",
-    "sha": "0c0a1b5cfffebfc4e18e5963b8b81e5c66854b5a",
-    "date": "2026-11-09"
+    "sha": "2447a178fa38db4c8ab045bcba1cae2388749c4b",
+    "date": "2026-12-13"
   }
 ]
