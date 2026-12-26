@@ -3,14 +3,14 @@
     "repo": "principia-artificialis",
     "label": "Principia Artificialis",
     "role": "Research program",
-    "sha": "7201267efcd1d3b38bd524c350d7cd38a28bd211",
-    "date": "2026-12-25"
+    "sha": "9c840db65fc4d106f9c53933ca90e11a56ac0b4e",
+    "date": "2026-12-26"
   },
   {
     "repo": "sovereign-veritas",
     "label": "Sovereign Veritas",
     "role": "Authorization gate",
-    "sha": "22d5b5b028c27ce90f4e0981a3a1a407f7b53c18",
+    "sha": "881f4f9438d6abcdad919f289f788124674169d5",
     "date": "2026-12-25"
   },
   {
