@@ -6,8 +6,6 @@
 
 <div align="center">
 
-<img src="https://holland202.github.io/principia-artificialis/figures/principia_hero.png" alt="Principia Artificialis" width="100%" />
-
 # Chad Holland
 
 **Machine Builder · Self-Taught AI Researcher (since 2026) · AI-Assisted Software Development**
@@ -21,6 +19,22 @@
 *Vincit Omnia Veritas — Truth Conquers All*
 
 </div>
+
+---
+
+## Start here: three ways to explore or contribute
+
+| Interested in | Start with | First contribution |
+| --- | --- | --- |
+| Reproducible AI research | [Principia Artificialis](https://github.com/holland202/principia-artificialis) | [Choose an entry challenge](https://github.com/holland202/principia-artificialis/tree/main/challenges/entry) |
+| AI agent authorization and evidence verification | [Sovereign Veritas](https://github.com/holland202/sovereign-veritas) | [Reproduce a demo or review a claim](https://github.com/holland202/sovereign-veritas/issues/79) |
+| Local-first AI and small models | [Hugging Face laboratory](https://huggingface.co/holland202) | Explore a model card or dataset and report a bounded finding in the corresponding public project |
+
+**New contributors welcome:** source review, documentation, negative results, and independent reproductions are all valuable. Participation is voluntary and unpaid; AI assistance is disclosed, and AI agreement is not independent validation. [Public research dashboard](https://holland202.github.io/principia-artificialis/dashboard.html) · [Research collaboration invitation](https://github.com/holland202/principia-artificialis/issues/26).
+
+<p align="center">
+<img src="https://holland202.github.io/principia-artificialis/figures/principia_hero.png" alt="Principia Artificialis" width="100%" />
+</p>
 
 ---
 
