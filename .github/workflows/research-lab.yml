@@ -30,7 +30,8 @@ jobs:
         working-directory: src
         run: |
           node --test scripts/test_research_lab.js
-          node scripts/research_lab.js --check
+          # On main a stale image is what the refresh job below repairs, so it must not stop that job.
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then node scripts/research_lab.js --check; fi
           python3 -c "from pathlib import Path; import xml.etree.ElementTree as ET; [ET.parse(p) for p in Path('assets').glob('research-*.svg')]"
   refresh:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
