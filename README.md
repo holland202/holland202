@@ -71,6 +71,41 @@ My background is in industrial machine building. I began exploring AI research i
 
 ---
 
+### Sovereign Intelligence Research Observatory
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/observatory-swarm.svg" />
+    <img src="assets/observatory-swarm-static.svg" alt="Illustrative eight searchers and a shared map, not a measured trajectory" width="100%" />
+  </picture>
+</p>
+
+Eight-searcher concept illustration, not an experimental replay. Explore the [actual SKN example](https://github.com/holland202/skn-v1-/tree/ecd8a9590c4000159354bbc65aad72dd5baeb67d/examples/eight-searchers).
+
+<p align="center">
+  <a href="https://github.com/holland202/skn-v1-/blob/ecd8a9590c4000159354bbc65aad72dd5baeb67d/docs/RESULTS_2026-12-28.md"><img src="assets/observatory-evidence.svg" alt="SKN K10: gain retained at 50 percent loss, ACK 98 percent and ONCE 38 percent; 5 of 6 predictions held, P3 refuted; self-tested simulation" width="100%" /></a>
+</p>
+
+[Read K10's pinned results, limitations and negative prediction](https://github.com/holland202/skn-v1-/blob/ecd8a9590c4000159354bbc65aad72dd5baeb67d/docs/RESULTS_2026-12-28.md). These are the reported numbers, not a new reproduction. Gain retained means improvement over silence relative to zero-loss gain, not percentage of targets found.
+
+<p align="center">
+  <img src="assets/observatory-network.svg" alt="Six selected public research repositories with their recorded main branch commit tips" width="100%" />
+</p>
+
+[Principia](https://github.com/holland202/principia-artificialis) · [SKN](https://github.com/holland202/skn-v1-) · [Veritas](https://github.com/holland202/sovereign-veritas) · [Memory Layer](https://github.com/holland202/sovereign-memory-layer) · [Veritas Science](https://github.com/holland202/veritas-science) · [Veritas Holo](https://github.com/holland202/veritas-holo)
+
+[Full recorded public commit hashes](data/observatory.json) · [Refresh workflow](.github/workflows/observatory.yml). The network shows common ownership, not dependencies. The snapshot is refreshed daily if accessible; failures leave the previous snapshot in place.
+
+<p align="center">
+  <img src="assets/observatory-collaboration.svg" alt="Human-directed AI collaboration, with ChatGPT, Claude and Copilot contributing to public research records" width="100%" />
+</p>
+
+Roles illustrate the collaboration, not a change to the research method. AI-assisted reviews are not independent validation. [Principia method and controls](https://github.com/holland202/principia-artificialis/blob/main/METHOD.md).
+
+The graphics are generated locally with Python's standard library. To reproduce or verify them, run `python3 scripts/observatory.py render`, `python3 scripts/observatory.py check` and `python3 -m unittest discover -s scripts -p test_observatory.py`. No additional paid API or service is required; Actions remain subject to GitHub's usage limits.
+
+---
+
 ### Sovereign Research Lab
 
 <p align="center">
