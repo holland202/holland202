@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "principia-artificialis",
+    "sha": "63ddff2b902a0079475769d76e5d1ee6dfe2d32c"
+  },
+  {
+    "repo": "skn-v1-",
+    "sha": "ecd8a9590c4000159354bbc65aad72dd5baeb67d"
+  },
+  {
+    "repo": "sovereign-veritas",
+    "sha": "03a158d81f67579dc6b48a41bf2cd2de7ad27d0b"
+  },
+  {
+    "repo": "sovereign-memory-layer",
+    "sha": "d88a66fe8dcfcbccea94d1bb84a449678df747fe"
+  },
+  {
+    "repo": "veritas-science",
+    "sha": "2447a178fa38db4c8ab045bcba1cae2388749c4b"
+  },
+  {
+    "repo": "veritas-holo",
+    "sha": "d1291d187a49795e1413f26773ff1d17ba183bbc"
+  }
+]
