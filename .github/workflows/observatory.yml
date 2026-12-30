@@ -1,0 +1,63 @@
+name: research-observatory
+on:
+  pull_request:
+    paths:
+      - 'scripts/observatory.py'
+      - 'scripts/test_observatory.py'
+      - 'assets/observatory-*.svg'
+      - 'data/observatory.json'
+      - '.github/workflows/observatory.yml'
+      - 'README.md'
+  schedule:
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: observatory-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact event revision
+        run: |
+          git init -q src
+          git -C src fetch --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
+          git -C src checkout -q --detach FETCH_HEAD
+      - name: Verify generated assets and run tests
+        working-directory: src
+        run: |
+          python3 scripts/observatory.py check
+          python3 -m unittest discover -s scripts -p test_observatory.py -v
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact tested revision
+        run: |
+          git init -q src
+          git -C src fetch --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
+          git -C src checkout -q --detach FETCH_HEAD
+      - name: Refresh public commit tips and verify
+        working-directory: src
+        run: |
+          python3 scripts/observatory.py refresh
+          python3 scripts/observatory.py check
+          python3 -m unittest discover -s scripts -p test_observatory.py -v
+      - name: Publish only changed Observatory telemetry
+        working-directory: src
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git add data/observatory.json assets/observatory-network.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public observatory commit tips'
+          git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
