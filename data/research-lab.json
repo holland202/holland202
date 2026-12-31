@@ -3,15 +3,15 @@
     "repo": "principia-artificialis",
     "label": "Principia Artificialis",
     "role": "Research program",
-    "sha": "f4ce5828e6c465c4059de844ab2eef66d84724c8",
-    "date": "2026-12-30"
+    "sha": "fd80a3055451fa3aff9179f35a23f0e7fd705b4b",
+    "date": "2026-12-31"
   },
   {
     "repo": "sovereign-veritas",
     "label": "Sovereign Veritas",
     "role": "Authorization gate",
-    "sha": "03a158d81f67579dc6b48a41bf2cd2de7ad27d0b",
-    "date": "2026-12-26"
+    "sha": "a5289550466f54720972d08b26183251a42b4b92",
+    "date": "2026-12-31"
   },
   {
     "repo": "sovereign-memory-layer",

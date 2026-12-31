@@ -5,11 +5,11 @@
     <text x="16" y="29" font-size="21" font-weight="700">Repository command center</text>
     <text x="16" y="51" fill="#a6b6c7">Public main branches · UTC commit dates</text><g transform="translate(16 68)"><rect width="296" height="51" rx="7" fill="#151e29"/>
       <text x="10" y="21" font-size="17" font-weight="600">Principia Artificialis</text>
-      <text x="10" y="41" fill="#67e8f9" font-family="monospace">f4ce5828e6c4</text>
-      <text x="286" y="41" text-anchor="end">2026-12-30</text></g><g transform="translate(16 127)"><rect width="296" height="51" rx="7" fill="#151e29"/>
+      <text x="10" y="41" fill="#67e8f9" font-family="monospace">fd80a3055451</text>
+      <text x="286" y="41" text-anchor="end">2026-12-31</text></g><g transform="translate(16 127)"><rect width="296" height="51" rx="7" fill="#151e29"/>
       <text x="10" y="21" font-size="17" font-weight="600">Sovereign Veritas</text>
-      <text x="10" y="41" fill="#67e8f9" font-family="monospace">03a158d81f67</text>
-      <text x="286" y="41" text-anchor="end">2026-12-26</text></g><g transform="translate(16 186)"><rect width="296" height="51" rx="7" fill="#151e29"/>
+      <text x="10" y="41" fill="#67e8f9" font-family="monospace">a5289550466f</text>
+      <text x="286" y="41" text-anchor="end">2026-12-31</text></g><g transform="translate(16 186)"><rect width="296" height="51" rx="7" fill="#151e29"/>
       <text x="10" y="21" font-size="17" font-weight="600">Sovereign Memory</text>
       <text x="10" y="41" fill="#67e8f9" font-family="monospace">d88a66fe8dcf</text>
       <text x="286" y="41" text-anchor="end">2026-12-13</text></g><g transform="translate(16 245)"><rect width="296" height="51" rx="7" fill="#151e29"/>
