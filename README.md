@@ -232,15 +232,17 @@ Representative members:
 
 ### Contributions to other projects
 
-Defect reports and pull requests on repositories I don't own. **Historical status snapshot from 2026-10-22; follow links for current state.**
+Defect reports and pull requests on repositories I don't own. AAP conformance entries updated 2026-12-31. Other entries reflect 2026-10-22.
 
 | Project | Contribution | Status | Link |
 |---------|--------------|--------|------|
-| opena2a-standards/aap-conformance | Showed a verifier that skips the presenter-proof signature check (§4.6) still passed all 43 conformance fixtures | **Fixed by the maintainer** (PR #6, commit `f0d1339`) | [Issue #4](https://github.com/opena2a-standards/aap-conformance/issues/4) |
-| opena2a-standards/aap-conformance | Two fixtures pinning the UNKNOWN_KEY checks (follow-up to #4) | Open pull request, not yet reviewed | [PR #8](https://github.com/opena2a-standards/aap-conformance/pull/8) |
+| opena2a-standards/aap-conformance | Showed a verifier that skips the presenter-proof signature check (§4.6) still passed all 43 conformance fixtures | **Fixed by the maintainer** ([PR #6](https://github.com/opena2a-standards/aap-conformance/pull/6), commit `f0d1339`) | [Issue #4](https://github.com/opena2a-standards/aap-conformance/issues/4) |
+| opena2a-standards/aap-conformance | Proposed two `UNKNOWN_KEY` tests for a missing key and a key that doesn’t match the declared algorithm | Maintainers rebuilt and merged both in [PR #55](https://github.com/opena2a-standards/aap-conformance/pull/55) on 2026-12-24 | [Original PR #8](https://github.com/opena2a-standards/aap-conformance/pull/8) |
 | opena2a-org/oasb | Most test files bypass the adapter, so only 69 of 245 tests reach it | Open | [Issue #40](https://github.com/opena2a-org/oasb/issues/40) |
 | GenAI-Security-Project/agent-control-standard | `toolCallRequest` has no idempotency binding, so a retry can repeat an external effect | Open | [Issue #200](https://github.com/GenAI-Security-Project/agent-control-standard/issues/200) |
 | johnbenac/graphmd | Clarify slash-ref ambiguity for GH-005 repository imports | Closed, not merged | [PR #438](https://github.com/johnbenac/graphmd/pull/438) |
+
+For [AAP #8](https://github.com/opena2a-standards/aap-conformance/pull/8#issuecomment-7163086769), Claude (Opus 5.5) wrote the proposed generator code at my direction. On 2026-12-31, [the maintainer acknowledged the missing credit](https://github.com/opena2a-standards/aap-conformance/pull/8#issuecomment-8260507791) and agreed to add that disclosure to the repository.
 
 ---
 
